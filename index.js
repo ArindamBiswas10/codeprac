@@ -9,7 +9,7 @@ app.use("/user", userRouter);
 
 async function connectDB() {
   try {
-    await mongoose.connect("mongodb+srv://Arindam:AIf3MrzInbgPYDlS@cluster0.kkzaz.mongodb.net/umang");
+    await mongoose.connect(process.env.MONGO_URI) ;
     console.log("MongoDB Connected");
   } catch (error) {
     console.error(error);
